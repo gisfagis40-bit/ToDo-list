@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #e9eef6;
+  color: #172033;
+}
+
+.app {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 12px;
+}
+
+h1 {
+  margin: 0 0 20px;
+}
+
+button,
+input {
+  font: inherit;
+  border-radius: 8px;
+}
+
+button {
+  padding: 8px 14px;
+  border: 1px solid #1d4ed8;
+  background: #ffffff;
+  color: #1d4ed8;
+  cursor: pointer;
+}
+
+.form {
+  display: flex;
+  gap: 8px;
+}
+
+.form input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid #8490a6;
+}
+
+.form button,
+.filter button.aktif {
+  background: #1d4ed8;
+  color: #ffffff;
+}
+
+.pesan {
+  min-height: 1.2em;
+  margin: 6px 0;
+  color: #b91c1c;
+  font-size: 0.9rem;
+}
+
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.daftar {
+  list-style: none;
+  padding: 0;
+}
+
+/* Tugas yang belum selesai */
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+  padding: 10px 12px;
+  border: 1px solid #c5cede;
+  border-left: 6px solid #f59e0b;
+  border-radius: 8px;
+}
+
+.item[hidden] {
+  display: none;
+}
+
+.item input {
+  width: 18px;
+  height: 18px;
+}
+
+.teks {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.hapus {
+  border-color: #b91c1c;
+  color: #b91c1c;
+}
+
+/* Tugas yang sudah selesai: latar hijau, garis hijau, teks dicoret */
+.item.selesai {
+  background: #dcfce7;
+  border-left-color: #15803d;
+}
+
+.item.selesai .teks {
+  text-decoration: line-through;
+  color: #4b5563;
+}
+
+.ringkasan {
+  margin-bottom: 0;
+  color: #4b5563;
+}
